@@ -2,11 +2,11 @@
 
 A Flutter gas leak alarm app. It shows a gas sensor's live reading and raises a high-priority alert the moment a leak is reported.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![Flutter](.github/badges/flutter.svg)
+![Dart](.github/badges/dart.svg)
+![Firebase](.github/badges/firebase.svg)
+![Platform](.github/badges/platform-android.svg)
+![License: MIT](.github/badges/license-mit.svg)
 
 <p align="center">
   <img src="docs/media/demo.gif" alt="Gas Guard demo: live sensor reading, then a leak alert" width="720">
