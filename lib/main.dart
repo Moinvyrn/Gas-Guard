@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:gas_guard/pages/fetch_data.dart';
-import 'package:gas_guard/pages/home.dart';
 import 'package:gas_guard/pages/notifications.dart';
 import 'api/firebase_api.dart';
 import 'firebase_options.dart';
